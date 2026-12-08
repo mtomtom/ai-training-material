@@ -1,0 +1,36 @@
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and models downloaded when the notebooks run
+data/
+models/
+checkpoints/
+outputs/
+pv/
+PlantCaduceus/
+*.fa
+*.fa.gz
+*.vcf
+*.gguf
+*.safetensors
+ml-training-exercises/
+
+# Model weights, except the small pre-trained autoencoders
+*.pt
+!02_autoencoder/pretrained/*.pt
+
+# Secrets
+.env
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Claude Code settings and logs
+.claude/

@@ -1,0 +1,140 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "PlantVillage training-day sample",
+  "description": "Stratified sample of 30 colour images per class (38 classes) from PlantVillage.",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "citeAs": "Mohanty, Hughes & Salathe (2016). Front. Plant Sci. 7:1419. doi:10.3389/fpls.2016.01419",
+  "datePublished": "2026-12-08",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "url": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "version": "1.0.0+source-commit-7f7ecc7",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "manifest.csv",
+      "name": "manifest.csv",
+      "contentUrl": "manifest.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e55326ab6f2a1981efb6b798884dc6fbf81b924c4a5c4e7c0fe3ddfec4da29b1"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "images",
+      "name": "images",
+      "encodingFormat": "image/jpeg",
+      "includes": "pv/raw/color/*/*"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "samples",
+      "name": "samples",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "samples/image_path",
+          "name": "image_path",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "manifest.csv"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/label",
+          "name": "label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "manifest.csv"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/crop",
+          "name": "crop",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "manifest.csv"
+            },
+            "extract": {
+              "column": "crop"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/disease",
+          "name": "disease",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "manifest.csv"
+            },
+            "extract": {
+              "column": "disease"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
