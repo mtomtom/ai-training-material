@@ -1,6 +1,6 @@
 # Extra exercise: Plant DNA language model — PlantCAD
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/extra_plantcad/plantcad.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/extra_plantcad/plantcad.ipynb)
 
 [PlantCAD](https://github.com/kuleshov-group/PlantCaduceus) (PlantCaduceus) is a DNA language model pre-trained on 16 flowering plant genomes. Participants load the model, turn a DNA sequence into embeddings, predict a masked base, and score maize SNPs zero-shot.
 

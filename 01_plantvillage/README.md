@@ -1,6 +1,6 @@
 # Exercise 1: Leaf images — PlantVillage and BioCLIP
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/01_plantvillage/plantvillage.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/01_plantvillage/plantvillage.ipynb)
 
 Participants take one real dataset through the whole workflow: **find → access → inspect → describe → model → stress test → reflect**. By the end they should be able to explain why a dataset that gives "99% accuracy" in papers can still produce a model that fails in a field.
 
@@ -31,6 +31,6 @@ Participants take one real dataset through the whole workflow: **find → access
 - **Step 1 results change over time.** The number of PlantVillage copies on Hugging Face, and their download counts, change as people upload new ones.
 - **Fallback.** If GitHub is slow on the day, the Step 2 download may not finish in time. Before the course, run Step 2 once, zip the resulting `pv/` folder and attach it to a [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) of this repository. On the day, participants can then download and unzip it in place of the Git clone:
   ```python
-  !wget -q https://github.com/YOUR-GITHUB-USERNAME/ml-training-exercises/releases/download/<tag>/pv.zip && unzip -q pv.zip
+  !wget -q https://github.com/mtomtom/ai-training-material/releases/download/<tag>/pv.zip && unzip -q pv.zip
   ```
   The PlantVillage licence (CC BY-SA 3.0) allows this, provided the credit and licence are kept with the copy.

@@ -1,6 +1,6 @@
 # Exercise 3: Build, fine-tune and prompt a language model — GuppyLM
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/03_guppylm/guppy_course.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/03_guppylm/guppy_course.ipynb)
 
 Participants make a chatbot called **Guppy**, a small fish who loves food, in three different ways, then compare them on the same questions:
 

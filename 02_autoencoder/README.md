@@ -1,6 +1,6 @@
 # Exercise 2: Autoencoders on handwritten digits
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/02_autoencoder/autoencoder.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/02_autoencoder/autoencoder.ipynb)
 
 Participants train a network to squeeze 28 × 28 images of handwritten digits through 16 numbers and back, then explore what it learned:
 

@@ -4,15 +4,15 @@ Three hands-on exercises in machine learning for plant and biological science, r
 
 | # | Exercise | What you learn | Open |
 |---|---|---|---|
-| 1 | [**Leaf images: PlantVillage and BioCLIP**](01_plantvillage/) | Finding and judging a dataset (FAIR principles, licences, metadata), zero-shot image classification, and how models learn shortcuts | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/01_plantvillage/plantvillage.ipynb) |
-| 2 | [**Autoencoders on handwritten digits**](02_autoencoder/) | Training a network, compression and latent spaces, reading labels from learned features, and dense versus convolutional networks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/02_autoencoder/autoencoder.ipynb) |
-| 3 | [**Build, fine-tune and prompt a language model: GuppyLM**](03_guppylm/) | Training a tiny LLM from scratch, fine-tuning Gemma with LoRA, and prompting a larger model | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/03_guppylm/guppy_course.ipynb) |
+| 1 | [**Leaf images: PlantVillage and BioCLIP**](01_plantvillage/) | Finding and judging a dataset (FAIR principles, licences, metadata), zero-shot image classification, and how models learn shortcuts | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/01_plantvillage/plantvillage.ipynb) |
+| 2 | [**Autoencoders on handwritten digits**](02_autoencoder/) | Training a network, compression and latent spaces, reading labels from learned features, and dense versus convolutional networks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/02_autoencoder/autoencoder.ipynb) |
+| 3 | [**Build, fine-tune and prompt a language model: GuppyLM**](03_guppylm/) | Training a tiny LLM from scratch, fine-tuning Gemma with LoRA, and prompting a larger model | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/03_guppylm/guppy_course.ipynb) |
 
 **Extra exercise**
 
 | # | Exercise | What you learn | Open |
 |---|---|---|---|
-| Extra | [**Plant DNA language model: PlantCAD**](extra_plantcad/) | DNA embeddings, masked-base prediction, and zero-shot scoring of maize SNPs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/ml-training-exercises/blob/main/extra_plantcad/plantcad.ipynb) |
+| Extra | [**Plant DNA language model: PlantCAD**](extra_plantcad/) | DNA embeddings, masked-base prediction, and zero-shot scoring of maize SNPs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtomtom/ai-training-material/blob/main/extra_plantcad/plantcad.ipynb) |
 
 ## Before the session
 
@@ -38,8 +38,8 @@ Free Colab GPUs are shared, so sometimes none is available, and sessions end aft
 ## Running on your own computer
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/ml-training-exercises.git
-cd ml-training-exercises
+git clone https://github.com/mtomtom/ai-training-material.git
+cd ai-training-material
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install jupyter torch torchvision matplotlib scikit-learn pandas
